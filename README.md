@@ -1,4 +1,4 @@
-# Hi, I'm Ahmed Abdelrahim 👋
+# Hi, I'm Ahmed Abdelrahim 
 
 Full-stack developer building secure, production-ready web and mobile apps with **TypeScript**, **Next.js**, **React Native**, **Supabase** and **Firebase**.
 
