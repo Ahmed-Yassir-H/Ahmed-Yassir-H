@@ -22,6 +22,7 @@ I care about the parts users never see but always feel: fast pages, solid sign-i
 
 ### SeaShell Sudan — tourism website & admin CMS
 **[Live site](https://seashell-sudan.vercel.app)** · Next.js 16 · TypeScript · Supabase · Resend
+
 Bilingual (English/Arabic) website for a Red Sea travel company, with a full admin CMS for destinations, packages, gallery, reviews, bookings and newsletters.
 - Two-step sign-in (TOTP authenticator apps, recovery codes) and per-person staff permissions
 - Nonce-based Content Security Policy, rate limiting and Cloudflare Turnstile on public forms
@@ -30,10 +31,12 @@ Bilingual (English/Arabic) website for a Red Sea travel company, with a full adm
 
 ### Campus Shuttle Tracker — real-time transport system
 **[Repository](https://github.com/Ahmedooo831/campus-shuttle-tracker)** · React Native (Expo) · React + Vite · Firebase
+
 Monorepo with three apps: a student app to see shuttles live on the map, a driver app that shares location, and an admin dashboard for routes, stations, drivers and analytics. Deployed with GitHub Actions to Firebase Hosting.
 
 ### Aurum Reserve — luxury gemstone catalog
 **[Live site](https://aurum-reserve.vercel.app)** · Next.js 15 · TypeScript · SQLite
+
 Catalog with filtering, per-stone pages and private inquiries, plus a secure admin panel with two-factor sign-in, bulk import/export and backups.
 - *Source code is private.*
 
