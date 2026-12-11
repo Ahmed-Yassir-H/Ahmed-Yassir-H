@@ -1,6 +1,6 @@
 # Hi, I'm Ahmed Yassir
 
-I'm a junior full-stack developer in Kuala Lumpur. I build websites and mobile apps from first design to live launch, in **English and Arabic**.
+I'm a junior full stack developer in Kuala Lumpur. I build websites and mobile apps from first design to live launch, in **English and Arabic**.
 
 ## Tech stack
 
@@ -24,18 +24,18 @@ I'm a junior full-stack developer in Kuala Lumpur. I build websites and mobile a
 
 An AI assistant that answers patients' questions from a clinic's own price list and policies, in Bahasa Malaysia, English and Chinese, and books appointments. Built for dental clinics in Malaysia.
 
-- Checks every answer against the clinic's documents before showing it, and hands the question to staff instead of guessing (61/61 on a 61-question test set, with no made-up answers)
-- Online booking with no double-bookings, plus an owner dashboard with two-step sign-in
+- Checks every answer against the clinic's documents before showing it, and hands the question to staff instead of guessing (all 61 questions right on a three language test set, with no invented answers)
+- Online booking that never double books, plus an owner dashboard protected by 2FA
 - Secure document uploads, rate limiting, 157 automated tests and CI on every push
 
 ### SeaShell Sudan: tourism website and admin system
 
 **[Visit the website](https://www.seashellsudan.org)** | Next.js, TypeScript, Tailwind CSS, Supabase
 
-An English and Arabic website for a Red Sea travel company, with a full right-to-left layout.
+An English and Arabic website for a Red Sea travel company, with a full right to left layout for Arabic.
 
 - Admin system where staff update trips, photos and bookings without touching code
-- Two-step sign-in, per-person staff permissions, rate limiting and bot protection
+- 2FA sign in, permissions for each staff member, rate limiting and bot protection
 - Google search appearances nearly doubled in three months (September to December 2026)
 
 *This is a client project, so the source code is private.*
@@ -44,7 +44,7 @@ An English and Arabic website for a Red Sea travel company, with a full right-to
 
 **[Open the app](https://footballprediction.free.nf)** (free account needed) | React Native, Expo, PHP, MySQL, Groq AI
 
-My final-year group project, where fans join leagues, predict match results and earn points.
+My final year group project, where fans join leagues, predict match results and earn points.
 
 - AI prediction assistant, with rate limiting and caching
 - Match data from three sports APIs
