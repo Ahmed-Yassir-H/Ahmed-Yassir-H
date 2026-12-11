@@ -12,10 +12,21 @@ I'm a junior full-stack developer in Kuala Lumpur. I build websites and mobile a
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat&logo=supabase&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white)
 
 ## Featured work
+
+### Dental Support Assistant: AI front desk for dental clinics
+
+**[Try the live demo](https://dental-support-assistant.vercel.app)** | **[Source code](https://github.com/Ahmed-Yassir-H/dental-support-assistant)** | Next.js, TypeScript, PostgreSQL + pgvector, Groq AI
+
+An AI assistant that answers patients' questions from a clinic's own price list and policies, in Bahasa Malaysia, English and Chinese, and books appointments. Built for dental clinics in Malaysia.
+
+- Checks every answer against the clinic's documents before showing it, and hands the question to staff instead of guessing (61/61 on a 61-question test set, with no made-up answers)
+- Online booking with no double-bookings, plus an owner dashboard with two-step sign-in
+- Secure document uploads, rate limiting, 157 automated tests and CI on every push
 
 ### SeaShell Sudan: tourism website and admin system
 
